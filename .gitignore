@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# datasets and model artifacts (regenerated, not source-controlled)
+data/
+checkpoints/
+
+# editor/env
+.vscode/
+.venv/
+venv/
